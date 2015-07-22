@@ -1,4 +1,4 @@
-#Classes tree
+#Class tree
 
 - Controller : _Processes the event loop, send the events to Model (which passes them to PlayerSession) ; triggers the update processing of the View._
 
