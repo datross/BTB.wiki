@@ -1,16 +1,17 @@
 #Classes tree
 
-- Controller :
+- Controller : _Processes the event loop, send the events to Model (which passes them to PlayerSession) ; triggers the update processing of the View._
 
-- Model :
+- Model : _Contains the internal game data._
 
-    * MapData
-    * MapReader
-    * PlayerSession
+    * MapData : _Contains the raw current map data (read from his Json file)_
+    * MapReader : _Throws scene elements to PlayerSession in real time_
+    * PlayerSession : _Computes the score_
 
-- View :
+- View : _Display and play the entire game._
 
-    * GameScene (public : InterfaceElement) : 
-        + SceneElement
-    * Menus... (public : InterfaceElement)
-    * GameSound 
+    * GameScene (public : InterfaceElement) : _The game part of the display_
+        + SceneElement : _(Abstract class) Generic graphical object in the scene_
+    * Menus... (public : InterfaceElement) : _Menu parts of the display_
+        + Button : _Simple button_
+    * GameSound : _Sound playing_
