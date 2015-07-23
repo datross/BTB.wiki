@@ -4,7 +4,7 @@
 
 - Model : _Contains the internal game data._
 
-    * MapData : _Contains the raw current map data (read from his Json file)_
+    * [MapData](https://github.com/datross/BTB/wiki/MapData) : _Contains the raw current map data (read from his Json file)_
     * MapReader : _Throws scene elements to PlayerSession in real time_
     * PlayerSession : _Computes the score_
 
