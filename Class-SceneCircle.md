@@ -1,6 +1,6 @@
 # Class SceneCircle
 
-Inherits from 
+Inherits from [SceneElement](https://github.com/datross/BTB/wiki/Class-SceneElement).
 
 ##Constructor 
 
