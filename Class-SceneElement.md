@@ -4,7 +4,9 @@ SceneElement is the mother class of every graphical element in the scene (circle
 
 ## Constructor
 
-`SceneElement();`
+```cpp
+SceneElement();
+```
 
 ## Member functions
 
