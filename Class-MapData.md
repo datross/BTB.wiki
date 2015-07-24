@@ -1,4 +1,4 @@
-#MapData
+#Class MapData
 
 * Constructor : 
 
