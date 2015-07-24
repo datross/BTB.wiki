@@ -2,8 +2,12 @@
 
 ##Constructor 
 
-`SceneCircle(sf::RenderWindow& window);`
+```cpp
+SceneCircle(sf::RenderWindow& window);
+```
 
 ##Destructor
 
-`~SceneCircle();`
+```cpp
+~SceneCircle();
+```
