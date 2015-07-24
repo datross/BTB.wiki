@@ -10,7 +10,13 @@ SceneElement();
 
 ## Member functions
 
-### `virtual void SceneElement::prepare(float time) = 0;`
-Lets the element compute his position and eventually his images to display.
-### `virtual void SceneElement::show() = 0;`
+#### prepare
+```cpp
+virtual void SceneElement::prepare(float time) = 0;
+```
+Computes the element position and eventually its images to display.
+### show
+```cpp
+virtual void SceneElement::show() = 0;
+```
 Displays the element.
