@@ -14,7 +14,12 @@ SceneCircle(sf::RenderWindow& window);
 ~SceneCircle();
 ```
 ## Member functions
+####Prepare
+```cpp
+void SceneCircle::prepare(float time);
+```
 
-#### `void SceneCircle::prepare(float time);`
-
-#### `void SceneCircle::show();`
+####show
+```cpp
+void SceneCircle::show();
+```
