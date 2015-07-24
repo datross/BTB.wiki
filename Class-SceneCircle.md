@@ -1,5 +1,7 @@
 # Class SceneCircle
 
+Inherits from 
+
 ##Constructor 
 
 ```cpp
