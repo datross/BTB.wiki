@@ -13,5 +13,5 @@ tv.setTime(time); // time is of type sf::Time
 
 ##show
 ```cpp
-show(view);
+tv.show(view);
 ```
