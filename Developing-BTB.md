@@ -1,4 +1,5 @@
 #Developing BTB
+See the [class tree](https://github.com/datross/BTB/wiki/Class-tree) to understand the code.
 
 The project follows an MVC design pattern.
 
